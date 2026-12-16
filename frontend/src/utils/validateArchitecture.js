@@ -4,19 +4,27 @@ const VALID_COMPONENT_TYPES = new Set([
   'backend',
   'worker',
   'database',
+  'document-database',
   'cache',
-  'storage',
+  'object-storage',
   'auth',
   'authorization',
-  'external_api',
-  'message_queue',
-  'load_balancer',
+  'external-api',
+  'message-queue',
+  'load-balancer',
   'gateway',
   'service',
-  'ai_service',
+  'ai-service',
   'cloud',
   'container',
   'custom',
+
+  // Legacy component types for previously saved architectures
+  'storage',
+  'external_api',
+  'message_queue',
+  'load_balancer',
+  'ai_service',
 ])
 
 function isObject(value) {
